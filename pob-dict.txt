@@ -93,6 +93,7 @@ getsessionid
 ggpk
 giflib
 glext
+GLFW
 gowor
 headerfunction
 heraldof
