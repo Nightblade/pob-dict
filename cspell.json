@@ -24,6 +24,8 @@
         "**/Dockerfile",
         "**/docker-compose.yml",
         "**/src/Export/Scripts/passivetree.lua",
+        "**/src/Export/genspec.lua",
+        "**/src/Export/specOverrides.lua",
         /* ************************ Auto-generated files from here down ************************ */
         "**/src/Data/Bases/*",
         "**/src/Data/ModScalability.lua",
