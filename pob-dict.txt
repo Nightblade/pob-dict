@@ -276,6 +276,7 @@ vari
 viromancer
 vuln
 Weap
+WEAPONSET
 webp
 wheeldown
 wheelup
