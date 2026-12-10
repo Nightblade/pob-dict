@@ -19,6 +19,7 @@ autoequip
 automagical
 basecost
 basetakenFlat
+benchcraft
 blahblahdrugs
 bnot
 brittlebg
