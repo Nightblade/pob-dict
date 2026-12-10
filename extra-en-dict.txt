@@ -58,6 +58,7 @@ pinnable
 popout
 popouts
 progenesis
+reallocatable
 reave
 reaver
 regurgitator
