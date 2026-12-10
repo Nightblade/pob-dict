@@ -59,6 +59,7 @@ cbinners
 ccitro
 CedrN
 CelestiaTheDryad
+Celteron
 celuck
 chinhodado
 christian-trzcinski
@@ -167,8 +168,10 @@ Ivniinvi
 jabaruben
 jacul
 JadedCricket
+JannSchippmann
 jclfocused
 jeremykvlim
+Jetttyy777
 jfarrell731
 jfindley
 jjbi123
@@ -357,6 +360,7 @@ scristall
 secondfry
 sengokudaikon
 Sentinent
+serg9375
 ShadowTrolll
 sherardy
 sida-wang
