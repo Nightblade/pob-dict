@@ -61,6 +61,8 @@ progenesis
 reallocatable
 reave
 reaver
+recraft
+recrafting
 regurgitator
 Replayability
 reranking
