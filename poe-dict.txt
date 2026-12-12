@@ -355,6 +355,7 @@ bloodgrin
 bloodgrip
 Bloodhunger
 bloodmagic
+Bloodmoon
 Bloodnotch
 bloodplay
 bloodpriest
@@ -369,6 +370,7 @@ bloodshaper
 bloodshapers
 bloodsinger
 bloodsoaked
+Bloodstalker
 bloodstorm
 Bloodthief
 bloodwing
@@ -391,6 +393,7 @@ Bonemeld
 bonereaver
 boneshaper
 boneshatter
+Bonespear
 bonespire
 bonestalker
 bonestilts
@@ -456,6 +459,7 @@ Brylla
 Brynhand's
 Brynhands
 Bugbot
+Bunkerbuster
 burtok
 Bynden
 Byrnabas
@@ -520,6 +524,7 @@ chaosresist
 chaosstorm
 chaosweaver
 charan
+Chargedflame
 chatbox
 Chayula
 Chayula's
@@ -543,6 +548,7 @@ chokepoint
 chollinger
 cholotl
 chrometouched
+Chronal
 chronomancer
 Chronomancy
 chronophage
@@ -658,6 +664,7 @@ dawnbreaker
 Dawnlit
 dawnstrider
 deadhand
+Deatheater
 deathflutter
 deathmage
 Deathmarch
@@ -808,6 +815,7 @@ Earendel's
 earthbreaker
 Earthbreaking
 eartheater
+Earthrend
 earthshatter
 Earthshattering
 Eber
@@ -1341,7 +1349,9 @@ Hoghunt
 hollowpoint
 hollowskull
 Holten
+Holyflame
 Homeguard
+Honourbound
 Honourhold
 honourhome
 hoofprints
@@ -2050,8 +2060,10 @@ otairo
 otesha
 outlevel
 outro
+Overamplification
 overcap
 overcapped
+Overclad
 Overheadslam
 overperforming
 overprepared
@@ -2432,10 +2444,12 @@ serverside
 seryl
 Seske's
 sevet
+Sevira's
 shadestalker
 Shadowpriest
 Shadowstalk
 shadowstalker
+Shadowstep
 shadowstitch
 shakari
 shambler
@@ -2627,6 +2641,7 @@ spriggans
 springleaf
 Spycraft
 stabby
+Staggershot
 Staghorn
 stamatis
 stantinus
@@ -2690,6 +2705,7 @@ Stormgore
 stormguard
 stormhand
 stormheart
+Stormhunt
 stormmage
 stormrider
 stormsail
@@ -2711,6 +2727,7 @@ stridevolf
 striketail
 strongarm
 Strugglescream
+Stunforged
 Stylebender
 Styrn's
 Styrns
@@ -2940,6 +2957,7 @@ turong
 Tuskbearer
 Tuskbeast
 Twinclasp
+Twinshot
 twinslice
 Twoheaded
 twyzel
@@ -3242,6 +3260,7 @@ wonderwalker
 woodful
 woodsplitter
 worldcarver
+Worldcutter
 wormblaster
 Wraeclast
 Wraeclastian

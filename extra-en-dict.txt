@@ -5,6 +5,7 @@ arbalists
 arcanist
 augmentable
 bloodthirst
+Bomblet
 boobytrapped
 bossness
 cascadable
@@ -25,6 +26,8 @@ debuffs
 desynced
 downlevels
 dreadnaught
+duplicant
+duplicants
 eclipsis
 elementalist
 emanant

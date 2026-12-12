@@ -31,6 +31,8 @@ BossSulpurGas
 BringerofBlood
 BundleofWoe
 BurrowerVacuume
+CadigansMasterwork
+CandlemakersIncinerate
 categorybeasts
 categorydemon
 categoryeldritch
@@ -41,6 +43,7 @@ chance_rollovercapped
 ChargedDashof
 CharmEnchange
 CharmUnaffectedby
+ChayulasGrasp
 ChilloftheMountain
 ChinsolDamage
 CoagulationofGore
@@ -72,6 +75,7 @@ FireballIncusionLightning
 FistofWar
 Flameblastof
 flatphysicaldamagevalues
+FontofAnger
 Fusilladeof
 garply
 GenadeExplosion
@@ -85,6 +89,7 @@ GSRoboHoundBellyDamage
 HARMONICMEAN
 helmetatlas
 HuhuGrub
+HyrrisDraw
 ImplicitUnaffectedby
 Incinerateof
 incursionlimb
@@ -92,12 +97,15 @@ ingame
 intimidating_cry_empowerd_attacks_deal_double
 intjewel
 Intricade
+IzarosPrototype
 jewelcircle
 KHTML
 KinahraJump
 LegsGenadeExplosion
 LifeonKill
 LightningArrowof
+LundarasGale
+MaligarosPerfection
 ManaonKill
 MarceustheDefaced
 MeleeStrikesMaraduerPhys
@@ -108,6 +116,7 @@ ModLGOHIgnited
 monstercategory
 MPSTwilightSorcerorFireball
 MutatedUniqueAmluet
+NgamahusFire
 Nonpathing
 onlineleague
 oulborn
@@ -142,6 +151,9 @@ ScorchingRayofImmolation
 SDPS
 setoption
 settimeout
+SevirasHunger
+SevirasMalice
+SevirasWrath
 Shapeshifted
 ShieldInsteadofLife
 ShredderofGladiators
@@ -150,6 +162,7 @@ Siezing
 Singlular
 skill_charge_matery_skill_speed
 skillgem
+SoleraisSpite
 Spelleweaving
 Stacatto
 Strikeof
@@ -178,6 +191,7 @@ UniqueManaScarificeToAllies1
 UniqueModifyableWhileCorrupted1
 UniqueNonherent
 uulnetol
+ViridisLead
 VisceraHarbingerof
 VisceraIncarnationof
 VisceraNightmareof
