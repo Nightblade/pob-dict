@@ -26,6 +26,7 @@
         "**/src/Export/Scripts/passivetree.lua",
         "**/src/Export/genspec.lua",
         "**/src/Export/specOverrides.lua",
+        "**/src/Export/Classes/GGPKData.lua",
         /* ************************ Auto-generated files from here down ************************ */
         "**/src/Data/Bases/*",
         "**/src/Data/ModScalability.lua",
@@ -79,6 +80,7 @@
         "**/src/Data/MercenaryStatMap.lua",
         "**/src/Data/ModRunes.lua",
         "**/src/Data/Viscera.lua",
+        "**/src/Data/ModAssassinCoin.lua",
     ],
     "allowCompoundWords": false,
     "patterns": [],

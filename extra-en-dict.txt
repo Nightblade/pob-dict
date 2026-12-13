@@ -127,6 +127,7 @@ unshattered
 Unsight
 unsocket
 untargetable
+vampirically
 Verglas
 Waterskin
 Weakspot

@@ -528,6 +528,7 @@ Chargedflame
 chatbox
 Chayula
 Chayula's
+Chayulas
 Chernobog
 Chernobog's
 Cherrubim
@@ -1532,6 +1533,7 @@ Katla
 Keita
 Kelari
 Kelari's
+Kelaris
 Keth
 Ketzuli
 keyblade
@@ -1893,6 +1895,7 @@ Morvak
 morvant
 Morwyn
 motiata
+Mountainsplitter
 multicastable
 Multiclone
 Multiproj
@@ -1929,6 +1932,7 @@ Nautilord
 Navali
 Navali's
 Navira
+Naviras
 nebria
 nebulis
 nebuloch
@@ -2169,6 +2173,7 @@ Proboscite
 proclar
 progressors
 projectilespeed
+Prosperos
 protoguard
 protovaal
 Puhuarte
@@ -2269,6 +2274,7 @@ reliquarian
 Reliquarians
 renkarr
 Renly
+Renlys
 Repudion
 resourcelogcreate
 resourcelogmainresolve
@@ -2445,6 +2451,7 @@ seryl
 Seske's
 sevet
 Sevira's
+Shademaster
 shadestalker
 Shadowpriest
 Shadowstalk
@@ -3141,6 +3148,7 @@ warband
 warbands
 Warbringer
 warcaller
+Warcallers
 warchief
 warcried
 warcries
