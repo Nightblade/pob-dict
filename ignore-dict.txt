@@ -69,6 +69,7 @@ EaterofWorlds
 EffigyofFear
 EGSavageGaint
 EnmitysEmbrace
+erruption_base_maximum_number_of_geyers
 ExposureonHit
 Exsanguinateof
 FireballIncusionFire
