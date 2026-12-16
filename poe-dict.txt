@@ -607,6 +607,7 @@ craiceann
 craiceann's
 craicic
 crastus
+crestshield
 criticals
 crits
 Crossblade
@@ -2920,6 +2921,7 @@ toru
 toruul
 Torvian
 Toryal
+towershield
 toxicist
 tradewith
 Trampletoe

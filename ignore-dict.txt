@@ -5,8 +5,11 @@ _ingite
 _momnetum_
 _ominion
 _otherwordly_
+_strint_
 ABTT
 ABTTAzmeriBasaliskShroud
+AffinityItemcritical
+AffinityItemspeed
 AilmentThresholdfromEnergyShield
 amuletatlas
 ANNOINT

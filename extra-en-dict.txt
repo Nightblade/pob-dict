@@ -65,6 +65,7 @@ reallocatable
 reave
 reaver
 recraft
+recrafted
 recrafting
 regurgitator
 Replayability
@@ -110,6 +111,7 @@ Uncursed
 uncustomised
 undamageable
 undeath
+undescribed
 unequip
 unequipping
 unequips
