@@ -81,6 +81,7 @@
         "**/src/Data/ModRunes.lua",
         "**/src/Data/Viscera.lua",
         "**/src/Data/ModAssassinCoin.lua",
+        "**/src/Data/ModBloodmarked.lua",
     ],
     "allowCompoundWords": false,
     "patterns": [],
