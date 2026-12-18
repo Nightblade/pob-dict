@@ -130,6 +130,7 @@ overheadslamforward
 passiveskillscreen
 passiveskillscreenjewelcircle
 PenanceBrandof
+PercentStrenth
 Perforateof
 permanenet_mercenary
 perp
