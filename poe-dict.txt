@@ -375,6 +375,7 @@ bloodsoaked
 Bloodstalker
 bloodstorm
 Bloodthief
+bloodwell
 bloodwing
 Blueflame
 blunderbore
@@ -458,13 +459,13 @@ brownsmith
 Brughor
 bruteforce
 Brylla
+brynden
 Brynhand's
 Brynhands
 Bugbot
 Bunkerbuster
 burtok
-Bynden
-Byrnabas
+byrnabas
 Cadigan
 Cadigan's
 Cadiro
@@ -1929,6 +1930,7 @@ namelock
 namelocking
 Nametaker
 namharim
+naoma
 napora
 napuatzi
 narumoa
@@ -2067,6 +2069,7 @@ oskarm
 osmea
 ossecati
 Osseodon
+osteomancy
 Oswin
 otairo
 otesha
@@ -2880,6 +2883,7 @@ thunderquiver
 thundersight
 thunderskull
 Thunderstep
+thundersteps
 thunderstrike
 Tibbs
 Tibbs's
