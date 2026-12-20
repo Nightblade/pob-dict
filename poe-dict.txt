@@ -2464,6 +2464,7 @@ serverside
 seryl
 Seske's
 sevet
+sevira
 Sevira's
 Shademaster
 shadestalker

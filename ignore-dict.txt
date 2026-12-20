@@ -172,6 +172,7 @@ skillgem
 SoleraisSpite
 Spelleweaving
 Stacatto
+stack_infintely
 Strikeof
 strjewel
 StunThresholdfromEnergyShield
