@@ -248,6 +248,7 @@ basemetal
 basetype
 basetypes
 Batoor
+batstorm
 Battershout
 battlecharger
 battlehaste
