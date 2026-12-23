@@ -46,6 +46,7 @@ inversed
 Jaccard
 jowel
 jowels
+kopis
 leechable
 lessers
 Lumbermill
