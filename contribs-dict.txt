@@ -107,6 +107,7 @@ DS-Koala
 dshebib
 duiker101
 Dullson
+dzikidziki
 edmundsmith
 eduardomdalmaso
 Edvinas-Smita
@@ -127,6 +128,7 @@ ExaltedShard
 Fabere456
 fabianmaurer
 facepalmgamer
+Fakebl
 falbrechtskirchinger
 Felgrey
 FenikSRT4
@@ -143,6 +145,7 @@ FWidm
 g1y5x3
 g3kster
 gab-belanger
+generalct
 ghember
 Gomsoo
 Goufix
