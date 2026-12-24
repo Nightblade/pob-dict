@@ -3,6 +3,7 @@ name: Auto-update contribs-dict
 on:
   workflow_dispatch:
   schedule:
+    # Runs daily at 17:01 UTC (04:01 AEDT)
     - cron: "1 17 * * *"
 
 permissions: read-all
@@ -14,8 +15,6 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
-        with:
-          ref: ${{ github.head_ref }}
 
       - uses: nightblade/list-contributors-simple@v1
         with:
@@ -26,6 +25,7 @@ jobs:
           access_token: ${{secrets.GITHUB_TOKEN}}
 
       - run: |
+          touch contribs-dict.txt
           cat contribs-dict.txt >> contributors.txt
           export LC_ALL=C && sort -fu contributors.txt | grep -v "github-actions" > contribs-dict.txt
           wc -l contribs-dict.txt
@@ -34,3 +34,6 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Auto-commit contribs-dict.txt
+          file_pattern: "contribs-dict.txt"
+
+# spell-checker:words contribs AEDT stefanzweifel
