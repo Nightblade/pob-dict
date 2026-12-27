@@ -110,6 +110,7 @@ KinahraJump
 LegsGenadeExplosion
 LifeonKill
 LightningArrowof
+luaopen_socket_core
 LundarasGale
 MaligarosPerfection
 ManaonKill
