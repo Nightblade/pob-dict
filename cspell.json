@@ -120,6 +120,8 @@
         "blinde\\?d",
         // enem%a  (1)  src/Modules/ModParser.lua
         "enem%a",
+        // %snodes=   (2)  src/Modules/BuildListHelpers.lua
+        "%snodes=",
     ],
     "languageSettings": [],
     "reporters": [],

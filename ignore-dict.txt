@@ -44,6 +44,7 @@ categoryhumanoid
 categoryundead
 CGEArenaBeastBossSulpurGas
 chance_rollovercapped
+characterpanelbackdrop
 characterskilldisplaymods
 ChargedDashof
 CharmEnchange
