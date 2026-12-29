@@ -9,6 +9,7 @@ _strint_
 ABTT
 ABTTAzmeriBasaliskShroud
 AffinityItemcritical
+AffinityItemenergy
 AffinityItemspeed
 AilmentThresholdfromEnergyShield
 amuletatlas
