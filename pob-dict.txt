@@ -138,6 +138,7 @@ luajit
 luarocks
 luasocket
 luassert
+luts
 mainhand
 mainhandbg
 makensis
