@@ -112,8 +112,8 @@
         "\\(\"Botts\"",
         // [vV]ariant  (1)  src/Export/Scripts/uTextToMods.lua
         "\\[vV\\]ariant",
-        // (file paths/names)  (*)  "Assets/itemsseparatorfoil.png"
-        "(\"|')[a-z0-9_/%.-]+(png|jpe?g|webp|dds)(\"|')",
+        // (image file paths)  (*)  "Assets/itemsseparatorfoil.png"
+        "/([\"'])[a-z0-9_/%.-]+\\.(png|jpe?g|webp|dds)\\1/i",
         // "ABYS"  "ABYN"  "ASCS"  (1)  src/Modules/DataAbyssJewelLookUpTableHelper.lua
         "\"A(BY[SN]|SCS)\"",
         // blinde?d  (1)  src/Modules/ModParser.lua
