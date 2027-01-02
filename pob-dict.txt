@@ -285,6 +285,7 @@ WEAPONSET
 webp
 wheeldown
 wheelup
+WhispersoftheDamned
 writefunction
 xcopy
 zizaran
